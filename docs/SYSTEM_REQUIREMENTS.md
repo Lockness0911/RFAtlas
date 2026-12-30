@@ -28,13 +28,13 @@ The packaged Phase037 module vermagic is exactly:
 6.18.58.1-microsoft-standard-WSL2
 ```
 
-RF hardware loading requires the managed distribution kernel release to match that string. If the kernel is different:
+RF hardware loading requires the managed distribution kernel release to match that string. If the kernel is different, RF Atlas is designed to:
 
-- setup and startup skip module loading
-- RF Spectrum, Baseband Spectrum, Logic Analyser, Environment and RF survey capture are unavailable
-- Connection Diagnostics Only, historical recordings, floor plans, surveys, heatmaps and reports remain available
+- skip module loading during setup and startup
+- leave RF Spectrum, Baseband Spectrum, Logic Analyser, Environment and RF survey capture unavailable
+- keep Connection Diagnostics Only, historical recordings, floor plans, surveys, heatmaps and reports available
 
-A later WSL kernel update can therefore disable RF hardware until a matching driver is packaged.
+Kernel-mismatch behaviour has not been fully validated. A later WSL kernel update can therefore disable RF hardware until a matching driver is packaged.
 
 ## Internet provisioning
 

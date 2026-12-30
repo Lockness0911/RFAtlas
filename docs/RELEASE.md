@@ -42,6 +42,8 @@ Other Phase037 adapters are experimental. See [Hardware compatibility](HARDWARE.
 4. Allow internet access for Linux package provisioning.
 5. Reboot if setup requests it, then resume setup if needed.
 
+Installation, repair and uninstallation were successfully tested during v0.45.4 development. The final public installer contains a licensing-only update, with all functional components unchanged. Installer reboot/resume has not been fully validated.
+
 See [Installation and uninstallation](INSTALL.md).
 
 ## Checksums
@@ -72,5 +74,7 @@ Original RF Atlas software is source-available under LSL-1.0. Third-party compon
 See [LICENCE](../LICENCE), [third-party notices](../LICENCES/THIRD-PARTY-NOTICES.md) and [licensing information](LICENSING_COMPLIANCE.md).
 
 ## Known limitations
+
+RF Atlas is an initial public pre-release and is not a professionally calibrated or production-certified RF measurement instrument.
 
 See [Known limitations](LIMITATIONS.md).

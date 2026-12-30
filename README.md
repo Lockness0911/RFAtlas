@@ -133,7 +133,7 @@ The verified adapter is the TP-Link Archer TXE70UH, USB ID `35bc:0102`, RTL8852C
 
 Other Phase037 USB adapters are experimental. See [Supported hardware](docs/HARDWARE.md).
 
-RF hardware loading requires WSL2 kernel `6.18.58.1-microsoft-standard-WSL2`. If the kernel is different, RF Atlas skips driver loading and remains available for connection-only use.
+RF hardware loading requires WSL2 kernel `6.18.58.1-microsoft-standard-WSL2`. If the kernel is different, RF Atlas is designed to skip driver loading and remain available for connection-only use. Kernel-mismatch behaviour has not been fully validated.
 
 ## Developer Information
 

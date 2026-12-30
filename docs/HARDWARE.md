@@ -40,7 +40,7 @@ If more than one compatible adapter is present, start the launcher with `--adapt
 | Module SHA-256 | `2dd60525d4d31256d1e07d497c497e5d240585c6a54f673b21349d2e9a2dcf78` |
 | Required kernel | `6.18.58.1-microsoft-standard-WSL2` |
 
-The driver loads only when the WSL2 kernel release matches the module vermagic. A mismatch skips module loading. RF Atlas then continues in connection-only mode.
+The driver loads only when the WSL2 kernel release matches the module vermagic. A mismatch is designed to skip module loading so RF Atlas can continue in connection-only mode. Kernel-mismatch behaviour has not been fully validated.
 
 ## Unsupported adapters
 
