@@ -25,6 +25,10 @@ RF Atlas runs on Windows 11 x64 with WSL2. RF hardware measurements currently re
 
 Ordinary users only need the Windows installer.
 
+**[Download RFAtlas-Setup.exe](https://github.com/Lockness0911/RFAtlas/releases/download/v0.45.4/RFAtlas-Setup.exe)**
+
+[RF Atlas v0.45.4 release page](https://github.com/Lockness0911/RFAtlas/releases/tag/v0.45.4)
+
 | Item | Details |
 |------|---------|
 | File | `RFAtlas-Setup.exe` |
@@ -33,12 +37,6 @@ Ordinary users only need the Windows installer.
 | Platform | Windows 11 x64 with WSL2 |
 | Package | Single-file Windows installer |
 | Network | Internet access required during installation |
-
-**Installer download, once the release is published:**  
-[Download RFAtlas-Setup.exe](https://github.com/Lockness0911/RFAtlas/releases/download/v0.45.4/RFAtlas-Setup.exe)
-
-**Release page:**  
-[RF Atlas v0.45.4](https://github.com/Lockness0911/RFAtlas/releases/tag/v0.45.4)
 
 These download links become available when the v0.45.4 release is published.
 
@@ -55,6 +53,7 @@ After downloading, confirm the installer and follow the [installation guide](doc
 - [System requirements](docs/SYSTEM_REQUIREMENTS.md) — Windows, WSL2, kernel and disk requirements
 - [Supported hardware](docs/HARDWARE.md) — verified adapter and experimental Phase037 adapters
 - [User guide](docs/USER_GUIDE.md) — how to use each RF Atlas tab
+- [Screenshots](docs/SCREENSHOTS.md) — all ten application tabs
 - [Troubleshooting](docs/TROUBLESHOOTING.md) — setup, kernel, adapter and connection problems
 - [Known limitations](docs/LIMITATIONS.md) — platform, measurement and hardware limits
 - [Bug reporting and support](https://github.com/Lockness0911/RFAtlas/issues) — report a problem or request help
@@ -101,15 +100,34 @@ If a multi-step survey is cancelled or incomplete, RF Atlas keeps the measuremen
 
 ## Screenshots
 
-Approved product screenshots are not yet included. Screenshots will be added only after review.
+These are genuine RF Atlas application screenshots. Personal wireless identifiers and local file paths have been removed from the published copies.
 
-Useful screenshots for this page would show:
+<p align="center">
+  <img src="docs/images/screenshots/rf-spectrum.png" alt="RF Spectrum tab showing relative power spectral density" width="960">
+</p>
+<p align="center"><em>RF Spectrum — relative power spectral density and waterfall history.</em></p>
 
-- RF Spectrum
-- Connection Diagnostics
-- Site Survey on a floor plan
-- Survey Heatmap
-- Sessions or report review
+<p align="center">
+  <img src="docs/images/screenshots/connection-diagnostics.png" alt="Connection Diagnostics tab showing historical combined connection and RF measurements" width="960">
+</p>
+<p align="center"><em>Connection Diagnostics — historical combined connection and RF measurements.</em></p>
+
+<p align="center">
+  <img src="docs/images/screenshots/site-survey.png" alt="Site Survey tab showing a measurement marker on a floor plan" width="960">
+</p>
+<p align="center"><em>Site Survey — measurement points placed on a floor plan.</em></p>
+
+<p align="center">
+  <img src="docs/images/screenshots/survey-heatmap.png" alt="Survey Heatmap tab showing a relative PSD visualisation with partial coverage" width="960">
+</p>
+<p align="center"><em>Survey Heatmap — relative PSD visualisation with partial coverage.</em></p>
+
+<p align="center">
+  <img src="docs/images/screenshots/survey-compare.png" alt="Survey Compare tab showing a demonstration comparison of the same survey" width="960">
+</p>
+<p align="center"><em>Survey Compare — demonstration comparing the same survey, not two independent surveys.</em></p>
+
+**[View all ten application screenshots](docs/SCREENSHOTS.md)**
 
 ## Hardware
 
@@ -149,6 +167,7 @@ Developer links:
 - [Regression tests](Application/tests/)
 - [Corresponding source](docs/CORRESPONDING_SOURCE.md)
 - [Release and verification notes](docs/RELEASE.md)
+- [Screenshot gallery](docs/SCREENSHOTS.md)
 - [Changelog](CHANGELOG.md)
 
 ## Licence

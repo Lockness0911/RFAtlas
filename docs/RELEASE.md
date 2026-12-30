@@ -1,6 +1,6 @@
 # RF Atlas v0.45.4 release
 
-RF Atlas v0.45.4 is distributed as a Windows installer through GitHub Releases.
+RF Atlas v0.45.4 is distributed as a Windows installer through GitHub Releases. The download links become available when the release is published.
 
 Release page: [https://github.com/Lockness0911/RFAtlas/releases/tag/v0.45.4](https://github.com/Lockness0911/RFAtlas/releases/tag/v0.45.4)
 
