@@ -6,7 +6,7 @@ Download the installer from the [RF Atlas v0.45.4 release page](https://github.c
 
 [Download RFAtlas-Setup.exe](https://github.com/Lockness0911/RFAtlas/releases/download/v0.45.4/RFAtlas-Setup.exe)
 
-Ordinary users only need the installer. The download links become available when the release is published.
+Ordinary users only need the installer. The installer is available from the v0.45.4 GitHub release.
 
 ## Before you start
 

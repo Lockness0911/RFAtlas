@@ -38,9 +38,7 @@ Ordinary users only need the Windows installer.
 | Package | Single-file Windows installer |
 | Network | Internet access required during installation |
 
-These download links become available when the v0.45.4 release is published.
-
-The installer is distributed through GitHub Releases. It is not stored in this Git source repository.
+The installer is available from the RF Atlas v0.45.4 GitHub release. It is not stored in this Git source repository.
 
 The other release files provide corresponding source, checksum verification and licensing information. They are not required for ordinary installation.
 
