@@ -1,0 +1,3 @@
+RF Atlas — Wireless & RF Diagnostics
+Version 0.45.4
+Copyright © 2026 RF Atlas

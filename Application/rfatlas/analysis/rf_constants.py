@@ -1,0 +1,8 @@
+"""RF PSD geometry shared by acquisition and display."""
+
+RF_BIN_WIDTH_MHZ = 0.125
+RF_BINS = 320
+RF_SPAN_MHZ = RF_BINS * RF_BIN_WIDTH_MHZ
+
+WATERFALL_ROWS = 100
+DEFAULT_HISTORY_LIMIT = 500

@@ -1,0 +1,11 @@
+Ubuntu WSL root filesystem bundled with RF Atlas v0.45.4
+
+File: ubuntu-noble-wsl-amd64-wsl.rootfs.tar.gz
+SHA-256: 8251e27ffff381a4af5f41dcb94d867de3e0d9774a9241908ab34555d99315ea
+Size: 356739129 bytes
+Distribution: Ubuntu 24.04 LTS (Noble Numbat)
+Installed packages recorded from the image: 527
+
+The package inventory is ubuntu-noble-wsl-packages.tsv.
+
+This image identity matches the Ubuntu root filesystem bundled with the RF Atlas v0.45.4 installer. Matching GPL/LGPL source packages are collected in `ubuntu-noble-wsl/`.

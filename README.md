@@ -1,0 +1,164 @@
+<p align="center">
+  <img src="Application/branding/rfatlas-256.png" alt="RF Atlas logo" width="128">
+</p>
+
+<h1 align="center">RF Atlas — Wireless &amp; RF Diagnostics</h1>
+
+<p align="center">
+  Developed by Lockness01<br>
+  Version 0.45.4
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows%2011-x64-0078D4" alt="Windows 11 x64">
+  <img src="https://img.shields.io/badge/WSL2-required-5C2D91" alt="WSL2 required">
+  <img src="https://img.shields.io/badge/licence-LSL--1.0-2E7D32" alt="Licence LSL-1.0">
+</p>
+
+RF Atlas is a Windows application for wireless connection monitoring and RF diagnostics. It helps you inspect a live Wi-Fi connection, measure relative RF spectrum from a compatible adapter, survey a floor plan, and review recorded sessions later.
+
+Typical uses include checking whether dropouts come from the local link, gateway, internet path or DNS; comparing signal and RF measurements across rooms; and keeping a record of a site survey for later review.
+
+RF Atlas runs on Windows 11 x64 with WSL2. RF hardware measurements currently require a compatible RTL8852CU USB adapter. Connection diagnostics can run without that adapter.
+
+## Download RF Atlas
+
+Ordinary users only need the Windows installer.
+
+| Item | Details |
+|------|---------|
+| File | `RFAtlas-Setup.exe` |
+| Version | 0.45.4 |
+| Size | Approximately 417 MB |
+| Platform | Windows 11 x64 with WSL2 |
+| Package | Single-file Windows installer |
+| Network | Internet access required during installation |
+
+**Installer download, once the release is published:**  
+[Download RFAtlas-Setup.exe](https://github.com/Lockness0911/RFAtlas/releases/download/v0.45.4/RFAtlas-Setup.exe)
+
+**Release page:**  
+[RF Atlas v0.45.4](https://github.com/Lockness0911/RFAtlas/releases/tag/v0.45.4)
+
+These download links become available when the v0.45.4 release is published.
+
+The installer is distributed through GitHub Releases. It is not stored in this Git source repository.
+
+The other release files provide corresponding source, checksum verification and licensing information. They are not required for ordinary installation.
+
+After downloading, confirm the installer and follow the [installation guide](docs/INSTALL.md).
+
+## Getting Started
+
+- [Download RF Atlas](#download-rf-atlas) — get the Windows installer and release files
+- [Installation and uninstallation](docs/INSTALL.md) — install, repair, resume after reboot, and uninstall
+- [System requirements](docs/SYSTEM_REQUIREMENTS.md) — Windows, WSL2, kernel and disk requirements
+- [Supported hardware](docs/HARDWARE.md) — verified adapter and experimental Phase037 adapters
+- [User guide](docs/USER_GUIDE.md) — how to use each RF Atlas tab
+- [Troubleshooting](docs/TROUBLESHOOTING.md) — setup, kernel, adapter and connection problems
+- [Known limitations](docs/LIMITATIONS.md) — platform, measurement and hardware limits
+- [Bug reporting and support](https://github.com/Lockness0911/RFAtlas/issues) — report a problem or request help
+
+## Features
+
+### RF Diagnostics
+
+- RF Spectrum
+- Baseband Spectrum
+- Logic Analyser
+- Environmental measurements
+
+RF values are relative measurements from the adapter. They are not calibrated dBm, RSSI or coverage figures. Scope capture is not currently supported. Logic analyser capture remains available.
+
+### Connection Diagnostics
+
+- Connection monitoring
+- Signal strength and link rate
+- Gateway and internet latency
+- DNS monitoring
+- Dropout and degradation detection
+- Combined connection and RF monitoring
+
+Connection-only mode does not require the RF adapter.
+
+### Spatial Diagnostics
+
+- Floor plans
+- Site surveys
+- Heatmaps
+- Survey comparison
+- Partial measurement retention
+
+If a multi-step survey is cancelled or incomplete, RF Atlas keeps the measurements already taken and labels incomplete coverage.
+
+### Recording and Analysis
+
+- Recorded sessions
+- Historical playback
+- Raw measurement inspection
+- Reports
+- Portable export and import archives
+
+## Screenshots
+
+Approved product screenshots are not yet included. Screenshots will be added only after review.
+
+Useful screenshots for this page would show:
+
+- RF Spectrum
+- Connection Diagnostics
+- Site Survey on a floor plan
+- Survey Heatmap
+- Sessions or report review
+
+## Hardware
+
+The verified adapter is the TP-Link Archer TXE70UH, USB ID `35bc:0102`, RTL8852CU, 2.4 / 5 / 6 GHz.
+
+Other Phase037 USB adapters are experimental. See [Supported hardware](docs/HARDWARE.md).
+
+RF hardware loading requires WSL2 kernel `6.18.58.1-microsoft-standard-WSL2`. If the kernel is different, RF Atlas skips driver loading and remains available for connection-only use.
+
+## Developer Information
+
+This repository contains the RF Atlas application source, Windows launcher and installer source, cleaned Phase037 driver source, documentation and licence files. Large binaries are published as GitHub Release assets.
+
+| Path | Contents |
+|------|----------|
+| [`Application/`](Application/) | Windows application, launcher, installer, branding and tests |
+| [`Application/rfatlas/`](Application/rfatlas/) | Python application source |
+| [`Application/launcher/`](Application/launcher/) | Windows launcher source and hardware helper |
+| [`Application/installer/`](Application/installer/) | Windows installer source and packaging scripts |
+| [`Application/branding/`](Application/branding/) | RF Atlas logo and icon assets |
+| [`Application/tests/`](Application/tests/) | Regression tests |
+| [`Application/docs/`](Application/docs/) | Additional developer notes |
+| [`Builds/Phase037/`](Builds/Phase037/) | Phase037 driver build script and kernel identity. The compiled module is packaged in the installer, not stored in Git |
+| [`Source_Code/`](Source_Code/) | Cleaned Phase037 RTL8852CU corresponding source, including firmware arrays |
+| [`docs/`](docs/) | User, installation, hardware, build and licensing documentation |
+| [`LICENCES/`](LICENCES/) | Original LSL-1.0 text and third-party licence texts |
+| [`Release/`](Release/) | Source-repository notes and checksum information for the installer. This directory is not GitHub Releases |
+| [`corresponding-source/`](corresponding-source/) | Corresponding-source notes, Ubuntu inventory, copyright notices and usbipd-win source |
+| [GitHub Releases](https://github.com/Lockness0911/RFAtlas/releases) | Installer, checksums, corresponding-source archives and packaged third-party notice |
+
+Developer links:
+
+- [Build instructions](docs/BUILD.md)
+- [Phase037 driver source](Source_Code/rtl8852cu-20251113-phase037/)
+- [Launcher build notes](Application/launcher/BUILD.md)
+- [Installer build notes](Application/installer/README.md)
+- [Regression tests](Application/tests/)
+- [Corresponding source](docs/CORRESPONDING_SOURCE.md)
+- [Release and verification notes](docs/RELEASE.md)
+- [Changelog](CHANGELOG.md)
+
+## Licence
+
+Original RF Atlas software is source-available under the [Lockness01 Software Licence (LSL) v1.0](LICENCE). The unmodified original LSL-1.0 text is in [LICENCES/LSL-1.0.txt](LICENCES/LSL-1.0.txt).
+
+Third-party components remain under their original licences. LSL-1.0 does not relicense the Realtek driver, firmware, Ubuntu root filesystem, usbipd-win, Python packages or Windows components.
+
+See [third-party notices](LICENCES/THIRD-PARTY-NOTICES.md), [licensing information](docs/LICENSING_COMPLIANCE.md) and [corresponding source](docs/CORRESPONDING_SOURCE.md).
+
+Commercial and organisational permission requests, and corresponding-source requests, may be submitted through [GitHub Issues](https://github.com/Lockness0911/RFAtlas/issues) or the [RF Atlas repository](https://github.com/Lockness0911/RFAtlas).
+
+Copyright © 2026 Lockness01.

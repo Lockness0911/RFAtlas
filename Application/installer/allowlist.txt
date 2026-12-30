@@ -1,0 +1,31 @@
+# Explicit RF Atlas release allowlist. Paths are relative to the repository root
+# unless they begin with Application/installer or Release.
+Application/requirements.txt
+Application/rfatlas
+Application/branding/rfatlas.ico
+Application/branding/rfatlas.png
+Application/branding/PRODUCT.txt
+Application/launcher/RFAtlas.exe
+Application/launcher/AssemblyInfo.cs
+Application/launcher/RFAtlasLauncher.cs
+Application/launcher/wsl_prepare.sh
+Application/launcher/install_hw_permissions.sh
+Application/launcher/rfatlas_hw_helper.py
+Application/launcher/hardware_compatibility.json
+Application/launcher/rfatlas_launcher.json
+Application/launcher/build_launcher.sh
+Application/launcher/build_launcher.ps1
+Builds/Phase037/8852cu.ko
+Builds/Phase037/kernel_release.txt
+Application/installer/RFAtlasSetup.cs
+Application/installer/AssemblyInfo.cs
+Application/installer/app.manifest
+Application/installer/pack_bundle.py
+Application/installer/validate_package.py
+Application/installer/provision_wsl.sh
+Application/installer/configure_wsl.sh
+Application/installer/allowlist.txt
+Application/installer/THIRD_PARTY.md
+Application/installer/README.md
+Release/cache/ubuntu-noble-wsl-amd64-wsl.rootfs.tar.gz
+Release/cache/usbipd-win_5.3.0_x64.msi

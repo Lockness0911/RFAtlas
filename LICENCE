@@ -1,0 +1,45 @@
+Lockness01 Software Licence (LSL) v1.0
+STATUS: AGREED
+
+Copyright © 2026 Lockness01
+Developer: Lockness01
+Date: 15 December 2026
+
+This licence covers original Lockness01 software. It does not apply to GPL, LGPL, shareware, Sony, or MediaTek material.
+
+Developer confirmation, 15 December 2026: these are the intended conditions. Personal use, inspection, copying, modification, and non-commercial community redistribution are permitted. Commercial and organisational use requires prior written permission from Lockness01. This confirmation is not a completed professional legal review.
+
+Coverage: This licence covers the original Lockness01 software identified below and subsequent versions released under this licence. The terms remain unchanged.
+
+Terms
+1. Free personal use.
+2. Permission to inspect, copy and modify the source code.
+3. Free non-commercial community redistribution.
+4. Copyright and licence notices must be retained.
+5. Contributions back to the developer are optional.
+6. Commercial and organisational use requires prior written permission from Lockness01.
+7. Copyright © 2026 Lockness01.
+
+Covered software
+- RF Atlas — Wireless & RF Diagnostics, the independently owned Windows application, and its original source
+- RFAtlas.exe, the Windows launcher, and its original source
+- RFAtlas-Setup.exe installer sources, including original setup, packaging, and provisioning scripts
+- RF Atlas branding, product metadata, and original documentation
+- Original Lockness01 RF Atlas scripts, including WSL configuration, hardware-permission, and launch-support scripts
+- Subsequent versions of the original Lockness01 RF Atlas software released under this licence
+
+Not covered
+- The modified Realtek RTL8852CU driver, including Builds/Phase037/8852cu.ko and Source_Code/rtl8852cu-20251113-phase037, which remains GPL-2.0
+- Firmware arrays compiled into that driver, which remain under the Realtek GPL-2.0 notices in the driver source
+- The Ubuntu 24.04 WSL root filesystem and Ubuntu packages, which remain under their original licences
+- usbipd-win 5.3.0, which remains GPL-3.0-only according to the upstream source notices
+- Python, PySide6, Qt, shiboken6, numpy, pyqtgraph, colorama, and other third-party packages provisioned for RF Atlas
+- wireless-regdb regulatory data and other third-party firmware or data files
+- WSL, WSLg, .NET Framework, WinForms, and other Microsoft Windows components
+- The original Sony BDP-S3200 CFW Builder software, which remains covered by LSL-1.0 as published for that project
+
+The unmodified original LSL-1.0 text is stored in LICENCES/LSL-1.0.txt.
+
+Permission requests
+Commercial and organisational permission requests for original Lockness01 RF Atlas software may be submitted through the RF Atlas GitHub project:
+https://github.com/Lockness0911/RFAtlas

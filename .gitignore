@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+Application/.venv/
+
+# Local configuration and secrets
+Application/launcher/rfatlas_launcher.local.json
+Application/launcher/wrdt_launcher.local.json
+*.local.json
+.env
+.env.*
+
+# Private data
+Data/
+Logs/
+Documents/
+Application/recordings/
+Application/backup/
+Application/archive/
+
+# Build intermediates
+Release/cache/
+Release/stage/
+Release/build/
+Release/*.zip
+*.log
+
+# Driver build products
+Source_Code/rtl8852cu-20251113-phase037/**/*.o
+Source_Code/rtl8852cu-20251113-phase037/**/*.ko
+Source_Code/rtl8852cu-20251113-phase037/**/*.mod
+Source_Code/rtl8852cu-20251113-phase037/**/*.mod.c
+Source_Code/rtl8852cu-20251113-phase037/**/*.cmd
+Source_Code/rtl8852cu-20251113-phase037/**/Module.symvers
+Source_Code/rtl8852cu-20251113-phase037/**/modules.order
+Source_Code/rtl8852cu-20251113-phase037/**/.tmp_versions/
+
+# Nested VCS metadata from third-party trees
+**/.git/
+**/.git/**
+
+# Large binaries distributed as GitHub Release assets
+Builds/Phase037/8852cu.ko
+Release/RFAtlas-Setup.exe
+corresponding-source/ubuntu-noble-wsl/sources/
+corresponding-source/ubuntu-noble-wsl/*.tar.gz
+
+# Kernel trees and experimental drivers
+Source_Code/WSL2-Linux-Kernel-*/
+Source_Code/rtl8852cu-20251113/
+Source_Code/rtl8852cu-20251113-phase038/
+Builds/Baseline/
+Builds/Phase038/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

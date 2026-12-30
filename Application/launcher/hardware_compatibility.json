@@ -1,0 +1,109 @@
+{
+  "driver_profile": "phase037",
+  "driver_module": "Builds/Phase037/8852cu.ko",
+  "source_table": "Source_Code/rtl8852cu-20251113-phase037/os_dep/linux/usb_intf.c",
+  "module_aliases": [
+    "35bc:0102",
+    "35bc:0101",
+    "35b2:0502",
+    "3574:6251",
+    "2c4e:0127",
+    "0db0:991d",
+    "0bda:c85d",
+    "0bda:c832",
+    "0bda:c85a"
+  ],
+  "notes": "VID:PID values are taken from the compiled Phase037 module aliases. Only CONFIG_RTL8852C USB IDs are present in Builds/Phase037/8852cu.ko. supported_bands lists RF bands that may be presented for that adapter. 6 GHz is omitted where the adapter or chipset does not support it.",
+  "adapters": [
+    {
+      "vid": "35bc",
+      "pid": "0102",
+      "name": "TP-Link Archer TXE70UH",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "hardware_verified",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "Hardware-verified tri-band Wi-Fi 6E adapter."
+    },
+    {
+      "vid": "35bc",
+      "pid": "0101",
+      "name": "TP-Link Archer TX50UH V1",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz"],
+      "band_notes": "Dual-band Wi-Fi 6 adapter. 6 GHz is not supported."
+    },
+    {
+      "vid": "35b2",
+      "pid": "0502",
+      "name": "TP-Link Archer TXE70UH",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "Tri-band Wi-Fi 6E adapter. Experimental until hardware-verified."
+    },
+    {
+      "vid": "3574",
+      "pid": "6251",
+      "name": "Sihai Lianzong RTL8852C",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "RTL8852C chipset is 6 GHz capable. Adapter bands remain experimental."
+    },
+    {
+      "vid": "2c4e",
+      "pid": "0127",
+      "name": "Mercusys MA86XH",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "Tri-band Wi-Fi 6E adapter. Experimental until hardware-verified."
+    },
+    {
+      "vid": "0db0",
+      "pid": "991d",
+      "name": "MSI AXE5400",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "Tri-band Wi-Fi 6E adapter. Experimental until hardware-verified."
+    },
+    {
+      "vid": "0bda",
+      "pid": "c85d",
+      "name": "Realtek RTL8852C USB",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "RTL8852C reference design. 6 GHz capable, experimental."
+    },
+    {
+      "vid": "0bda",
+      "pid": "c832",
+      "name": "Realtek RTL8832CU USB",
+      "chipset": "RTL8832CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz"],
+      "band_notes": "RTL8832CU is a dual-band Wi-Fi 6 chipset. 6 GHz is not supported."
+    },
+    {
+      "vid": "0bda",
+      "pid": "c85a",
+      "name": "Realtek RTL8852C USB",
+      "chipset": "RTL8852CU",
+      "driver_info": "RTL8852C",
+      "status": "experimental",
+      "supported_bands": ["2.4ghz", "5ghz", "6ghz"],
+      "band_notes": "RTL8852C reference design. 6 GHz capable, experimental."
+    }
+  ]
+}
